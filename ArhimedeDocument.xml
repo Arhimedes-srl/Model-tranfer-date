@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?> 
+<documente>
+<proprietar>
+  <initiator>Arhimedes</initiator> 
+  <id>IM</id>
+  <subUnitate></subUnitate>   
+  <dataInitiala>01.11.2025</dataInitiala> 
+  <dataFinala>30.11.2025</dataFinala> 
+</proprietar>
+<document>
+<ID>0011206336</ID>
+<data_emit>01.11.2025</data_emit>
+<nr_inreg>12112</nr_inreg>
+<tipDocument>FAV</tipDocument> 
+<data>01.11.2025</data> 
+<numar>12112</numar>
+<scadenta>.  .    </scadenta> 
+<tvaLaIncasare>0</tvaLaIncasare>	  
+<explicatii>Nota de plata</explicatii>
+<partenerCreanta>Bunatati Din Ardeal S.R.L.</partenerCreanta> 
+<partenerDatorie></partenerDatorie> 
+<tipValuta>RON</tipValuta>
+<sumaDocument>72.07</sumaDocument> 
+<codBun></codBun>
+<Tip_docn></Tip_docn>
+<articole>
+<articol>
+<denumire>CIORBA DE BURTA 100/300 GR</denumire>
+<codProdus></codProdus>
+<NC8></NC8>
+<um>BUC</um>
+<umSaft>H87</umSaft> 
+<cotaTva>11</cotaTva>
+<lot></lot>
+<gestiune>BUCATARIE</gestiune>
+<codGestiune>BUCA</codGestiune>
+<cantitate>3.000</cantitate>
+<pu>23.4200</pu>
+<valoare>70.27</valoare>
+<tva>7.73</tva>
+</articol>
+<articol>
+<denumire>ARDEI IUTE CRUD/MURAT.</denumire>
+<codProdus></codProdus>
+<NC8></NC8>
+<um>BUC</um>
+<umSaft>H87</umSaft> 
+<cotaTva>11</cotaTva>
+<lot></lot>
+<gestiune>BUCATARIE</gestiune>
+<codGestiune>BUCA</codGestiune>
+<cantitate>1.000</cantitate>
+<pu>1.8000</pu>
+<valoare>1.80</valoare>
+<tva>0.20</tva>
+</articol>
+</articole>
+</document>
+<document>
+<ID>0011206368</ID>
+<data_emit>01.11.2025</data_emit>
+<nr_inreg>2660</nr_inreg>
+<tipDocument>DVI</tipDocument> 
+<data>01.11.2025</data> 
+<numar>2660</numar>
+<scadenta>.  .    </scadenta> 
+<tvaLaIncasare>0</tvaLaIncasare>	  
+<explicatii>Creditare centralizata</explicatii>
+<partenerCreanta>Bunatati Din Ardeal S.R.L.</partenerCreanta> 
+<partenerDatorie></partenerDatorie> 
+<tipValuta>RON</tipValuta>
+<sumaDocument>72.07</sumaDocument> 
+<codBun></codBun>
+<Tip_docn></Tip_docn>
+<note>
+<nota>
+<cont>4111</cont> 
+<tip>cr</tip> 
+<tipTva>     </tipTva> 
+<suma>373.00</suma>
+<sumaValuta>0.00</sumaValuta>
+<denumirePartener>CLIENTI BAR</denumirePartener> 
+<numarNota>1</numarNota> 
+<pozitieNota>1</pozitieNota> 
+<obligatia>2660</obligatia>
+</nota>
+<nota>
+<cont>473</cont> 
+<tip>db</tip> 
+<tipTva>     </tipTva> 
+<suma>373.00</suma>
+<sumaValuta>0.00</sumaValuta>
+<denumirePartener>CLIENTI BAR</denumirePartener> 
+<numarNota>1</numarNota> 
+<pozitieNota>2</pozitieNota> 
+<obligatia>2660</obligatia>
+</nota>
+</note>
+<articole>
+</articole>
+</document>
+<parteneri>
+<partener> 
+<denumirePartener>Aquila Part Prod Com S.R.L.</denumirePartener>
+<ID>00285</ID>
+<codFiscal>6484554</codFiscal>
+<banca></banca>
+<email></email>
+<contBanca></contBanca>
+<adresa>Str. Malu Rosu, 105 A, -</adresa>
+<codPostal></codPostal>
+<localitate>Ploiesti</localitate>
+<codJudet>PH</codJudet>
+<telefon>0244512097</telefon>
+<contact></contact>
+<mobil></mobil>
+<atributFiscal>Da</atributFiscal>
+<IDTara>RO</IDTara>
+<tvaLaIncasare>Nu</tvaLaIncasare>
+<eClient>Nu</eClient>
+</partener> 
+<partener> 
+<denumirePartener>Bunatati Din Ardeal S.R.L.</denumirePartener>
+<ID>00255</ID>
+<codFiscal>29883910</codFiscal>
+<banca></banca>
+<email></email>
+<contBanca></contBanca>
+<adresa>B-dul Bucuresti, 57, -</adresa>
+<codPostal></codPostal>
+<localitate>Baia Mare</localitate>
+<codJudet>MM</codJudet>
+<telefon></telefon>
+<contact></contact>
+<mobil></mobil>
+<atributFiscal>Da</atributFiscal>
+<IDTara>RO</IDTara>
+<tvaLaIncasare>Da</tvaLaIncasare>
+<eClient>Nu</eClient>
+</partener> 
+</parteneri> 
+</documente>
